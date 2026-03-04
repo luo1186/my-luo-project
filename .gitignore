@@ -1,0 +1,73 @@
+# Dependencies
+node_modules/
+jspm_packages/
+bower_components/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*.tgz
+
+# Environment variables
+.env
+.env.test
+.env.local
+.env.production
+
+# Build outputs
+dist/
+build/
+out/
+storybook-out/
+.next/
+.nuxt/
+
+# Caches
+.cache/
+.parcel-cache/
+.npm/
+.eslintcache/
+.yarn-integrity/
+.lib-cov/
+
+# Coverage reports
+coverage/
+*.lcov
+.nyc_output/
+lib-cov/
+
+# Runtime data
+pids/
+*.pid
+*.seed
+*.pid.lock
+logs/
+tmp/
+temp/
+
+# Development tools
+.grunt/
+.lock-wscript/
+typings/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Optional npm cache directory
+.npm
+
+# Optional REPL history
+.node_repl_historynode_modules/
+.env
+＿pycache＿/
